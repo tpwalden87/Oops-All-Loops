@@ -19,7 +19,7 @@ Integer playerDef = 10;
 Integer playerAtk = 10;
 Boolean playerIsAlive = true;
 //List containing monster names
-List<String> monsterNames = new List<String>{'Ass Goblin','Turdmancer','Enchanted Fart', 'John', 'Poo Lord'};
+List<String> monsterNames = new List<String>{'Goblin','Skeleton','Enchanted Fart', 'John', 'Troll'};
 // Range for myRandomIndex
 Integer indexMaxValue = 4;
 Integer indexMinValue = 0;
@@ -38,8 +38,8 @@ Integer numberOfRounds = 0;
         Integer playerDamageDone = playerAtk - monsterDef;
         Integer monsterDamageDone = monsterAtk - playerDef;
         System.debug('A new enemy appears!' + ' It\'s a wild ' + monsterName + '!');
-        system.debug(monsterName+ ' Hp: ' + monsterHp + ' Def: ' + monsterDef + ' Atk: ' + monsterAtk);
-        system.debug(playerName+ ' Hp: '+ playerHp + ' Def: ' + playerDef + ' Atk: ' + playerAtk);
+        System.debug(monsterName+ ' Hp: ' + monsterHp + ' Def: ' + monsterDef + ' Atk: ' + monsterAtk);
+        System.debug(playerName+ ' Hp: '+ playerHp + ' Def: ' + playerDef + ' Atk: ' + playerAtk);
             while (battle) {
             
                     if (playerTurn && monsterHp > 0 ) {
@@ -51,11 +51,11 @@ Integer numberOfRounds = 0;
                             System.debug(monsterName + ' has been defeated.');
                             System.debug(playerName + ' won the battle.\n');
                         battle = false;               
-                        }
-                        else {
+                        } else {
                         playerTurn = false;
                         monsterTurn = true;
                         }
+                       
 
                     }
                     if (monsterTurn && playerHp > 0) {
